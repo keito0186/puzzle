@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Puzzle Game Prototype</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <div id="ui-layer">
+            <div class="stat-box">
+                <div class="label">COMBO</div>
+                <div id="combo-count" class="value">0</div>
+            </div>
+        </div>
+        
+        <div id="timer-container">
+            <div id="timer-bar"></div>
+        </div>
+
+        <canvas id="game-canvas"></canvas>
+        
+        <div id="instructions">
+            Drag to move orbs freely.<br>Match 3 or more to clear.
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
